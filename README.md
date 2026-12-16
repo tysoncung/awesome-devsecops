@@ -119,6 +119,12 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Security plugin available
   - Maven/Gradle integration
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for AI coding agents and CI
+  - Secrets and forbidden-pattern scanning
+  - Risky shell-command guard
+  - Lint/typecheck/test and quick a11y gates
+  - MCP server for agent integration
+
 ### Software Composition Analysis (SCA)
 
 - [Snyk Open Source](https://snyk.io/product/open-source-security-management/) - Dependency scanning
