@@ -388,6 +388,11 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Encrypted K8s secrets
   - GitOps-friendly
   - Open source
+- [Resync](https://resyncsecrets.com) - Hosted secrets manager built on OpenBao
+  - Access per person and per environment
+  - Short-lived read-only tokens for servers and GitHub Actions (OIDC)
+  - Audit log of every change, with key names and never values
+  - Free plan for up to 3 people
 
 ## CI/CD Security
 
