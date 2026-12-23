@@ -389,6 +389,11 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - GitOps-friendly
   - Open source
 
+- [trstctl](https://github.com/ctlplne/trstctl) - Self-hosted secrets management for workloads.
+  - Issues short-lived database credentials
+  - Supports lease renewal and revocation
+  - Rotates stored secrets
+
 ## CI/CD Security
 
 - [GitHub Advanced Security](https://github.com/features/security) - GitHub security features
