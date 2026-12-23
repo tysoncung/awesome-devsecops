@@ -146,6 +146,8 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Container images
   - IaC misconfigurations
 
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first SCA scanner that traces each vulnerable dependency copy back to the direct dependency and verifies fixes with a fresh scan.
+
 ### Secrets Detection
 
 - [GitGuardian](https://www.gitguardian.com/) - Secrets detection
