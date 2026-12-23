@@ -119,6 +119,11 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Security plugin available
   - Maven/Gradle integration
 
+- [patchlabs-cli](https://github.com/manra399/patchlabs-cli) - Static scanner for Supabase, Firebase and AI-built (Lovable, Bolt, Cursor) apps
+  - Reads SQL migrations for Row Level Security gaps (public or any-user reads, missing WITH CHECK, always-true policies)
+  - Flags service role keys in client code, unsigned payment webhooks and dependencies with OSV advisories
+  - SARIF 2.1.0 output and a GitHub Action; never connects to a database or runs your code
+
 ### Software Composition Analysis (SCA)
 
 - [Snyk Open Source](https://snyk.io/product/open-source-security-management/) - Dependency scanning
