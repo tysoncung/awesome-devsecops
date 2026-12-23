@@ -55,7 +55,7 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
 
 - [Certified DevSecOps Professional (CDP)](https://www.practical-devsecops.com/certified-devsecops-professional/) - Professional certification
 - [SANS DevSecOps Courses](https://www.sans.org/cyber-security-courses/?focus-area=application-security&training-format=) - Professional training
-- [Linux Foundation DevSecOps](https://training.linuxfoundation.org/training/secure-software-development-fundamentals/) - Secure development fundamentals
+- [Linux Foundation DevSecOps](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/) - Secure development fundamentals
 - [Cloud Security Alliance CCSK](https://cloudsecurityalliance.org/education/ccsk/) - Cloud security certification
 - [ISC2 CSSLP](https://www.isc2.org/Certifications/CSSLP) - Certified Secure Software Lifecycle Professional
 
