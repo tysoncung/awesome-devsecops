@@ -296,6 +296,7 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
 - [Sysdig Secure](https://sysdig.com/products/secure/) - Container and Kubernetes security
 - [Aqua Security](https://www.aquasec.com/) - Full lifecycle container security
 - [Tracee](https://github.com/aquasecurity/tracee) - Runtime security and forensics
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Hardened Python AI agent execution runtime with nine native sandboxed tools, WebSocket gateway, Docker isolation, and local Ollama support.
 
 ## Infrastructure Security
 
