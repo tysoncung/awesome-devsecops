@@ -529,6 +529,8 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Transparency log
   - Open source
 
+- [qsg-verify](https://github.com/quorumsealgroup/qsg-verify) - Zero-dependency, offline SHA-256 verifier for files and CHECKSUMS.txt / SHA256SUMS.txt lists.
+
 ## Cloud Security
 
 ### AWS Security
