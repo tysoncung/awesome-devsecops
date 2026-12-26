@@ -206,6 +206,11 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - 50 specialist agents, 140+ offensive tools over MCP
   - Runs on a local (Ollama/llama.cpp) or cloud LLM
 
+- [Barrion](https://barrion.io/ai-pentesting) - Agentic pentesting for web apps and APIs
+  - Runs on demand, on a schedule or from CI/CD through its API
+  - Checks findings against the live app
+  - Commercial, with a free passive scan
+
 ### API Security Testing
 
 - [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) - API security risks
