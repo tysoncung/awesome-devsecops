@@ -1,4 +1,4 @@
-# Awesome DevSecOps [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+ # Awesome DevSecOps [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of awesome DevSecOps tools, practices, and resources for integrating security into the software development lifecycle
 
@@ -173,6 +173,11 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Aho-Corasick pattern matching and Shannon entropy analysis
   - Native pre-commit hook and SARIF reporting for CI/CD
   - Statically compiled in Go with zero runtime dependencies
+
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Secret redaction and credential guard for AI coding agents.
+  - Redacts secrets in tool output before the model sees them
+  - Denies credential-file reads via Claude Code hooks
+  - Local binary, no network, no telemetry
 
 ## Security Testing
 
