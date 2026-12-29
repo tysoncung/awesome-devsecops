@@ -404,6 +404,7 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
 - [Jenkins Security Plugins](https://plugins.jenkins.io/security/) - Security plugins
 - [CircleCI Security](https://circleci.com/docs/security-overview/) - CI/CD security
 - [Azure DevOps Security](https://learn.microsoft.com/en-us/azure/devops/organizations/security/) - ADO security
+- [Litmiq MCP Security Scanner](https://github.com/litmiq/mcp-security-scanner) - Open-source GitHub Action and CLI that statically scans MCP servers and AI agent code in CI, grades them A+ to F, and fails the build below a set threshold.
 
 **Best Practices:**
 - Principle of least privilege
