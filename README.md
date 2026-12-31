@@ -146,6 +146,10 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Container images
   - IaC misconfigurations
 
+- [SecLynx](https://seclynx.com) - Commercial continuous security for code, dependencies and cloud
+  - Exploitability-aware prioritization
+  - Patch pull requests that are never auto-merged
+
 ### Secrets Detection
 
 - [GitGuardian](https://www.gitguardian.com/) - Secrets detection
