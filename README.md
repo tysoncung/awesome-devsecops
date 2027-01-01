@@ -146,6 +146,8 @@ DevSecOps is the philosophy of integrating security practices within the DevOps 
   - Container images
   - IaC misconfigurations
 
+- [Molosk](https://molosk.com) - Dependency reputation score (0-100), 3D dependency map, local scanner (84 rules, code stays local), GitHub PR check, and MCP integration. Proprietary/freemium with a free account.
+
 ### Secrets Detection
 
 - [GitGuardian](https://www.gitguardian.com/) - Secrets detection
